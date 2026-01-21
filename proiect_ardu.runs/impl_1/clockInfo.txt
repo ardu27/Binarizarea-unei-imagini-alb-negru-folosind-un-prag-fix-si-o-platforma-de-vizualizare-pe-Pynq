@@ -1,6 +1,6 @@
 -------------------------------------
 | Tool Version : Vivado v.2024.1
-| Date         : Tue Jan 20 20:37:53 2026
+| Date         : Wed Jan 21 20:32:46 2026
 | Host         : DESKTOP-TKEOE19
 | Design       : design_1
 | Device       : xc7z020-clg400-1--

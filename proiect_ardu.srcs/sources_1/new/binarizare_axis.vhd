@@ -46,9 +46,7 @@ architecture RTL of binarizare_axis is
     constant THRESH : unsigned(7 downto 0) := to_unsigned(128, 8);
 
 begin
-    --------------------------------------------------------------------------
-    -- AXI assignments
-    --------------------------------------------------------------------------
+ 
     m_axis_tdata  <= out_data;
     m_axis_tvalid <= out_valid;
     m_axis_tlast  <= out_last;
@@ -60,9 +58,7 @@ begin
     -- Copiem semnalul intern pe portul de iesire
     s_axis_tready <= s_ready_int;
 
-    --------------------------------------------------------------------------
-    -- Main process
-    --------------------------------------------------------------------------
+   
     process(aclk)
         variable pix_in : unsigned(7 downto 0);
     begin
@@ -74,18 +70,13 @@ begin
                 pixel_count  <= (others => '0');
                 total_pixels <= (others => '0');
             else
-                ------------------------------------------------------------------
-                -- Output handshake (consume)
-                ------------------------------------------------------------------
+               
                 if out_valid = '1' and m_axis_tready = '1' then
                     out_valid <= '0';
                     out_last  <= '0';
                 end if;
 
-                ------------------------------------------------------------------
-                -- Input handshake (produce)
-                ------------------------------------------------------------------
-                -- AICI FOLOSIM SEMNALUL INTERN (s_ready_int)
+     
                 if s_axis_tvalid = '1' and s_ready_int = '1' then
                     case state is
 

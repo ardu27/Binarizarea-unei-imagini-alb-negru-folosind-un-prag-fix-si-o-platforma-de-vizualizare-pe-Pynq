@@ -16,19 +16,19 @@ preplace inst binarizare_axis_0 -pg 1 -lvl 2 -x 1100 -y 280 -defaultsOSRD
 preplace inst axi_mem_intercon -pg 1 -lvl 4 -x 1930 -y 60 -defaultsOSRD
 preplace netloc axi_dma_mm2s_introut 1 2 2 1310 230 1660
 preplace netloc axi_dma_s2mm_introut 1 2 2 1310 380 1650
-preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 3 980 360 1300 390 1780
-preplace netloc xlconcat_0_dout 1 0 4 480 -40 960J 70 1270J -40 1670
 preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 490 160 950 90 1280 220 1760
 preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 2 970J 60 1260
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 3 980 360 1300 390 1780
+preplace netloc xlconcat_0_dout 1 0 4 480 -40 960J 70 1270J -40 1670
 preplace netloc axi_dma_M_AXIS_MM2S 1 1 3 980 80 1230J -30 1650
+preplace netloc axi_dma_M_AXI_MM2S 1 3 1 1770 -30n
+preplace netloc axi_dma_M_AXI_S2MM 1 3 1 1660 -10n
+preplace netloc axi_mem_intercon_M00_AXI 1 0 5 470 370 NJ 370 NJ 370 NJ 370 2080
 preplace netloc binarizare_axis_0_m_axis 1 2 1 1290 60n
 preplace netloc processing_system7_0_DDR 1 1 4 NJ 20 1220 -320 N -320 2110
 preplace netloc processing_system7_0_FIXED_IO 1 1 4 NJ 40 1240 -310 N -310 2100
 preplace netloc processing_system7_0_M_AXI_GP0 1 1 3 950 50 1250 -250 NJ
 preplace netloc ps7_0_axi_periph_M00_AXI 1 2 3 1310 210 NJ 210 2090
-preplace netloc axi_dma_M_AXI_MM2S 1 3 1 1770 -30n
-preplace netloc axi_mem_intercon_M00_AXI 1 0 5 470 370 NJ 370 NJ 370 NJ 370 2080
-preplace netloc axi_dma_M_AXI_S2MM 1 3 1 1660 -10n
 levelinfo -pg 1 -120 720 1100 1480 1930 2260
 pagesize -pg 1 -db -bbox -sgen -180 -330 2380 1120
 "
